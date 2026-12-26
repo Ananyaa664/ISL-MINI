@@ -1,0 +1,220 @@
+{
+  "timestamp": "2026-12-26T10:26:05",
+  "note": "Sanity check on the 26 RealSign reference images (1 per letter A-Z). Not a replacement for held-out test metrics in model_metrics.json.",
+  "total_images": 26,
+  "hands_detected": 25,
+  "correct_on_detected": 25,
+  "accuracy_on_detected": 1.0,
+  "accuracy_overall": 0.9615,
+  "static_model_loaded": true,
+  "dynamic_model_loaded": true,
+  "per_image": [
+    {
+      "expected": "A",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "A",
+      "confidence": 0.9611,
+      "correct": true
+    },
+    {
+      "expected": "B",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "B",
+      "confidence": 0.9743,
+      "correct": true
+    },
+    {
+      "expected": "C",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "C",
+      "confidence": 0.9754,
+      "correct": true
+    },
+    {
+      "expected": "D",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "D",
+      "confidence": 0.9716,
+      "correct": true
+    },
+    {
+      "expected": "E",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "E",
+      "confidence": 0.9469,
+      "correct": true
+    },
+    {
+      "expected": "F",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "F",
+      "confidence": 0.9742,
+      "correct": true
+    },
+    {
+      "expected": "G",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "G",
+      "confidence": 0.9759,
+      "correct": true
+    },
+    {
+      "expected": "H",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "H",
+      "confidence": 0.9845,
+      "correct": true
+    },
+    {
+      "expected": "I",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "I",
+      "confidence": 0.9841,
+      "correct": true
+    },
+    {
+      "expected": "J",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "J",
+      "confidence": 0.9381,
+      "correct": true
+    },
+    {
+      "expected": "K",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "K",
+      "confidence": 0.9739,
+      "correct": true
+    },
+    {
+      "expected": "L",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "L",
+      "confidence": 0.9743,
+      "correct": true
+    },
+    {
+      "expected": "M",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "M",
+      "confidence": 0.9819,
+      "correct": true
+    },
+    {
+      "expected": "N",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "N",
+      "confidence": 0.9622,
+      "correct": true
+    },
+    {
+      "expected": "O",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "O",
+      "confidence": 0.9617,
+      "correct": true
+    },
+    {
+      "expected": "P",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "P",
+      "confidence": 0.9872,
+      "correct": true
+    },
+    {
+      "expected": "Q",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "Q",
+      "confidence": 0.9741,
+      "correct": true
+    },
+    {
+      "expected": "R",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "R",
+      "confidence": 0.9887,
+      "correct": true
+    },
+    {
+      "expected": "S",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "S",
+      "confidence": 0.9704,
+      "correct": true
+    },
+    {
+      "expected": "T",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "T",
+      "confidence": 0.975,
+      "correct": true
+    },
+    {
+      "expected": "U",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "U",
+      "confidence": 0.9754,
+      "correct": true
+    },
+    {
+      "expected": "V",
+      "detected": true,
+      "hand_count": 1,
+      "predicted": "V",
+      "confidence": 0.9708,
+      "correct": true
+    },
+    {
+      "expected": "W",
+      "detected": false,
+      "predicted": null,
+      "confidence": 0.0,
+      "correct": false
+    },
+    {
+      "expected": "X",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "X",
+      "confidence": 0.976,
+      "correct": true
+    },
+    {
+      "expected": "Y",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "Y",
+      "confidence": 0.9835,
+      "correct": true
+    },
+    {
+      "expected": "Z",
+      "detected": true,
+      "hand_count": 2,
+      "predicted": "Z",
+      "confidence": 0.4459,
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "datasets": {
+    "realsign": {
+      "name": "RealSign ISL Alphabet Dataset",
+      "source": "https://github.com/RealSign62/RealSign-Indian-Sign-Language-Dataset",
+      "license": "CC0-1.0 (Public Domain)",
+      "type": "static_images",
+      "classes": "A-Z (26 classes)",
+      "status": "available",
+      "path": "data/raw/realsign"
+    },
+    "ayesha": {
+      "status": "skipped"
+    },
+    "mendeley_emergency": {
+      "name": "Emergency ISL Hand Gesture Video Dataset (Adithya V. & Rajesh R.)",
+      "source": "https://data.mendeley.com/datasets/2vfdm42337/1",
+      "doi": "10.17632/2vfdm42337.1",
+      "license": "CC BY 4.0",
+      "type": "dynamic_videos",
+      "classes": [
+        "accident",
+        "call",
+        "doctor",
+        "help",
+        "hot",
+        "lose",
+        "pain",
+        "thief"
+      ],
+      "downloaded_classes": [
+        "accident",
+        "call",
+        "doctor",
+        "help",
+        "hot",
+        "lose",
+        "pain",
+        "thief"
+      ],
+      "status": "available",
+      "path": "data/raw/mendeley_emergency"
+    },
+    "hf_sign_dictionary": {
+      "name": "Sign Dictionary ISL Words Video",
+      "source": "https://huggingface.co/datasets/suneetpaul/sign-dictionary-isl-words-video",
+      "license": "CC BY-SA 4.0",
+      "status": "skipped_large_single_sample",
+      "reason": "7.1 GB shards with ~1 video per gloss; not suitable for multi-sample supervised training."
+    }
+  }
+}
